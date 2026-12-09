@@ -385,6 +385,8 @@ historical snapshot has not been altered.
 | 2026-12-07 | `2026-12-07_predictions.json` | 32691 | `ed5e6a084f5b7636c447a5bb9507e8ed7cdad4b867c22eeb3c337e6c9fb6543c` |
 | 2026-12-08 | `2026-12-08_predictions.csv` | 32691 | `e6c260cbaee2e4e9c2c73884485f1c56e9a5f7bdfd53c0a83cb4ca7c07b213a5` |
 | 2026-12-08 | `2026-12-08_predictions.json` | 32691 | `4375e2bdcddfea1ce3308865acef9fd13e9b725bfeb87037f6ce20e318fbbc8a` |
+| 2026-12-09 | `2026-12-09_predictions.csv` | 32691 | `c173a9c0f20ca5351c7fc81d23f8e7d1a53e13b5f03d328831bfae0090059e89` |
+| 2026-12-09 | `2026-12-09_predictions.json` | 32691 | `70d713dcf2ece7c56581675bb8b0001024c3b06a9f84eed8e1468a5567877c11` |
 
 ## How to verify
 
